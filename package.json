@@ -20,6 +20,6 @@
   "type": "module",
   "dependencies": {
     "@supabase/supabase-js": "2.118.0",
-    "three": "^0.186.1"
+    "three": "^0.188.0"
   }
 }
